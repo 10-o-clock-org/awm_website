@@ -80,8 +80,11 @@
 
                 <br/>
                 <p><em>Mehr unter <a href="https://finception.de/finops-local" target="_blank">finception.de/finops-local</a>.</em></p>
-                <br/><br/>
-
+                           <br/><br/>
+<p>PS: In der KI kommen ständig Dinge hinzu, an die vorher niemand gedacht hat. Deshalb gibt es das AI Camp Würzburg: Das Programm entsteht vor Ort durch die Teilnehmenden. Profitier vom Wissen anderer, nutz die Gelegenheit, um Fragen zu stellen und mit Gleichgesinnten zu diskutieren. Der nächste Termin ist am 11. und 12. März 2027 im CAIRO der THWS. Infos und Tickets: <a href="https://ai-barcamp.de" target="_blank">ai-barcamp.de</a>.</p>
+<br/><br/>
+<a class="button" href="https://ai-barcamp.de" target="_blank">Jetzt Ticket sichern</a>
+<br/><br/>
             </div>
         </div>
     </div>

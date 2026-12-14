@@ -46,7 +46,7 @@
                 <h1>„Warum soll ich für Software Geld verlangen?“</h1>
                 <br/>
                 <figure>
-                            <img src="images/Interview Kevin Schuller finception finOps Local kostenlose Buchhaltungssoftware.webp" alt="Teaserbild für Interview mit Kevin Schuller von finception zur kostenlosen Buchhaltungssoftware finOps Local" />
+                            <img src="images/Interview Kevin Schuller Warum soll ich fuer Software Geld verlangen.webp" alt="Teaserbild für Interview mit Kevin Schuller von finception zur kostenlosen Buchhaltungssoftware finOps Local" />
                         </figure><br/><br/>
                 <p><a href="https://finception.de/presse/finops-local-kostenfrei">Uns hatte eine Pressemitteilung</a> erreicht, wonach das Würzburger Start-up finception GmbH seine lokale Buchhaltungssoftware für den Mac verschenkt. Ja, verschenkt. CEO <strong>Kevin Schuller</strong> begründet das mit KI. Wir wollten wissen, wie er dann Geld verdient und ob er nicht um sein eigenes Geschäft fürchtet.</p>
                 <p><a href="https://finception.de/">finception</a> wurde Ende 2021 gegründet und übernahm 2022 eine bestehende Buchhaltungssoftware. Aktuell gibt es vier Beschäftigte und rund 200 Kunden.</p>

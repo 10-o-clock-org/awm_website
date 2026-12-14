@@ -19,7 +19,8 @@
                     <div class="col span-12">
                         <h1>News</h1>
                         <p>Einfach auf den jeweilgen Aufzählungspunkt klicken, um direkt zur News zu gelangen.</p>
-                        <p> <a href="#podcasts2026">2026-09-30 | Welttag des Podcasts: 18 Podcasts aus Mainfranken</a><br/>
+                        <p> <a href="#interview-finception">2026-12-14 | „Warum soll ich für Software Geld verlangen?“</a><br/>
+                            <a href="#podcasts2026">2026-09-30 | Welttag des Podcasts: 18 Podcasts aus Mainfranken</a><br/>
                             <a href="#jubilaeum250">2026-07-29 | 250 Ausgaben und eine Idee, die von Anfang an dabei war</a><br/>
                             <a href="#zahlen2026">2026-07-08 | AI Week 2026: 1.067 Teilnehmende und ein Einkaufswagen</a><br/>
                             <a href="#startuppitches2026">2026-06-20 | AI Week: 13 Start-ups pitchen ihre Lösung</a><br/>
@@ -37,6 +38,54 @@
         </div>
         <!-- Start einer News-Section-->
 
+        <div class="section" id="interview-finception">
+    <div class="container">
+        <div class="grid">
+            <div class="col span-8">
+                <div class="spacer"></div>
+                <h1>„Warum soll ich für Software Geld verlangen?“</h1>
+                <br/>
+                <figure>
+                            <img src="images/Interview Kevin Schuller finception finOps Local kostenlose Buchhaltungssoftware.webp" alt="Teaserbild für Interview mit Kevin Schuller von finception zur kostenlosen Buchhaltungssoftware finOps Local" />
+                        </figure><br/><br/>
+                <p><a href="https://finception.de/presse/finops-local-kostenfrei">Uns hatte eine Pressemitteilung</a> erreicht, wonach das Würzburger Start-up finception GmbH seine lokale Buchhaltungssoftware für den Mac verschenkt. Ja, verschenkt. CEO <strong>Kevin Schuller</strong> begründet das mit KI. Wir wollten wissen, wie er dann Geld verdient und ob er nicht um sein eigenes Geschäft fürchtet.</p>
+                <p><a href="https://finception.de/">finception</a> wurde Ende 2021 gegründet und übernahm 2022 eine bestehende Buchhaltungssoftware. Aktuell gibt es vier Beschäftigte und rund 200 Kunden.</p>
+
+                <br/>
+
+                <h2>Du schreibst in deiner Pressemitteilung „Ich sehe keinen Sinn mehr darin, für Software an sich Geld zu verlangen“. Wie kam es zu der Einsicht, und womit verdienst du dann Geld?</h2>
+                <p>Geplant war <a href="https://finception.de/finops-local">finOps Local</a> eigentlich nicht. Wir entwickeln seit Anfang des Jahres unsere neue Cloud-Software. Aus diesem Entwicklungszweig haben wir probehalber eine lokale Version für macOS gebaut. Das hat Aufwand gekostet, ging aber viel schneller, als es noch vor wenigen Jahren möglich gewesen wäre. Da wurde mir klar: Software kann man sich mit KI heute und in Zukunft mit geringem Aufwand selbst bauen.</p>
+                <p>Geld nehmen wir für die Zusatzdienste, die bei uns Kosten verursachen. Dazu gehören der Versand von E-Rechnungen, etwa 20 Cent pro Rechnung, die Umsatzsteuer-Voranmeldung direkt an ELSTER und unsere KI-Modelle. Wer die Dienste nicht benötigt, zahlt nichts. Die Umsatzsteuer-Voranmeldung trägt man dann eben selbst im ELSTER-Portal ein.</p>
+
+                <h2>Du hättest eine einmalige Gebühr verlangen können. Warum tust du das nicht?</h2>
+                <p>Klar, wir hätten 100 Euro einmalig oder 50 Euro im Jahr nehmen können. Aber wenn ich mir heute eine neue Software für 30 Euro im Monat anschaue, frage ich mich zuerst: Was kostet es mich, das mit KI selbst zu bauen? In Tokens vielleicht einmalig 30 Euro, in Zeit deutlich mehr. Aber das mache ich einmal und dann nie wieder. Wenn ich mir als Geschäftsführer und Entwickler schon diese Frage stelle: Wie viele andere tun das wohl auch?</p>
+                <p>Noch kann man sich eine Buchhaltungssoftware nicht in ein paar Tagen vibe-coden. Da braucht es einiges an Fachwissen im Steuerrecht. Aber der Tag wird kommen, ob in einem, drei oder fünf Jahren. Warum soll ich ein Lizenzgeschäft aufbauen, das dann kaputt geht? Ein Preiskampf mit großen Anbietern ist für mich auch nicht erstrebenswert.</p>
+
+                <h2>An wen richtet sich finOps Local?</h2>
+                <p>An Selbstständige und sehr kleine Unternehmen. Die lokale Version läuft auf einem Rechner, an dem eine Person arbeitet. Aktuell nur für den Mac, eine Windows-Version ist geplant. Für uns ist das eine neue Zielgruppe, denn unsere bisherigen Kunden haben zehn bis 300 Mitarbeitende.</p>
+                <p>Für viele Selbstständige reicht ein KI-Support, persönlichen Support gibt es nicht. Alles, was man braucht, von der ersten E-Rechnung bis zum Jahresabschluss, ist enthalten.</p>
+
+                <h2>Wie sieht es mit Updates aus? Gerade bei Buchhaltung ändern sich ja Dinge, wie etwa ab 2027 schrittweise die Pflicht zur E-Rechnung.</h2>
+                <p>Updates kommen automatisch. Neue Funktionen und gesetzliche Änderungen bauen wir ohnehin in die Cloud-Version ein, und daraus erzeugen wir eine neue Installationsdatei. Noch machen wir das von Hand, später soll etwa jede Woche ein Update kommen.</p>
+                <p>Die Schnittstellen für E-Rechnung und ELSTER pflegen wir zudem nicht selbst. Das übernehmen externe Dienstleister. Deshalb braucht finOps Local wenig Wartung. Bei unserer Altsoftware, die wir 2022 mit der Firmenübernahme bekommen haben, ist das anders: Dort müssen wir jede Änderung am Umsatzsteuerformular oder am DATEV-Export selbst einprogrammieren.</p>
+
+                <h2>Greifen wir das noch mal auf: Wenn jeder seine Software selbst bauen kann, warum dann nicht auch die Cloud-Version? Hast du davor keine Angst?</h2>
+                <p>Die Cloud-Version lebt nicht von der Software allein. Mehrere Leute arbeiten gleichzeitig damit, es gibt Freigabeprozesse und persönlichen Service. Und bei Buchhaltung sind korrekte Buchungslogik, gesetzliche Anforderungen und Tests noch ein echter Burggraben. Langfristig kann KI auch das übernehmen. Wann, weiß niemand.</p>
+
+                <h2>Zum Schluss die Frage: Wohin entwickelt sich die Software-Branche? Mehr in deine Richtung mit Grundfunktionen, die kostenfrei sind, sowie kostenpflichtigen Zusatzfeatures und Support?</h2>
+                <p>Ich glaube, das Geld wird künftig mit Dienstleistungen verdient. Erstens mit Hosting: Wer Sevdesk oder Lexoffice für 20 oder 30 Euro im Monat nutzt, zahlt vermutlich primär dafür, dass er sich nicht um Server, Backups, Security und Aufbewahrung kümmern muss. Das kann so keine KI übernehmen. Die stellt dir keinen Server unter den Schreibtisch.</p>
+                <p>Zweitens mit persönlichem Support. Kunden mit 100 Mitarbeitenden und einem Buchhaltungsteam von drei bis fünf Leuten brauchen jemanden, der individuell auf Fragen antworten kann, zeitnah und persönlich. So etwas wird im KI-Zeitalter meiner Meinung nach sogar wertvoller. Die Wartung der Software dagegen wird man automatisieren können: Eine KI kann prüfen, was das Bundesfinanzministerium Neues schreibt, und selbst ein Update anstoßen.</p>
+                <p>So abwegig ist unser Weg nicht. Ich glaube, viele in der Softwarebranche haben ähnliche Überlegungen. Wir handeln jetzt schon und sagen es offen.</p>
+                <p>Danke dir, Kevin. Viel Erfolg weiterhin und viele zufriedene Kunden mit der kostenfreien und der kostenpflichtigen Variante.</p>
+
+                <br/>
+                <p><em>Mehr unter <a href="https://finception.de/finops-local" target="_blank">finception.de/finops-local</a>.</em></p>
+                <br/><br/>
+
+            </div>
+        </div>
+    </div>
+</div>        
        
 <div class="section" id="podcasts2026">
             <div class="container">
